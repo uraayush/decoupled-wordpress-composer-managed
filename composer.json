@@ -31,7 +31,13 @@
     }
   ],
   "keywords": [
-    "bedrock", "composer", "roots", "wordpress", "wp", "wp-config", "pantheon"
+    "bedrock",
+    "composer",
+    "roots",
+    "wordpress",
+    "wp",
+    "wp-config",
+    "pantheon"
   ],
   "support": {
     "issues": "https://github.com/pantheon-systems/wordpress-composer-managed/issues",
@@ -41,11 +47,14 @@
     {
       "type": "composer",
       "url": "https://wpackagist.org",
-      "only": ["wpackagist-plugin/*", "wpackagist-theme/*"]
+      "only": [
+        "wpackagist-plugin/*",
+        "wpackagist-theme/*"
+      ]
     },
     {
-        "type": "path",
-        "url": "upstream-configuration"
+      "type": "path",
+      "url": "upstream-configuration"
     }
   ],
   "require": {
@@ -56,16 +65,6 @@
     "roots/bedrock-autoloader": "*",
     "roots/bedrock-disallow-indexing": "*",
     "roots/wordpress": "*",
-    "wpackagist-plugin/wp-gatsby": "^2.0",
-    "pantheon-systems/pantheon-decoupled": "^1.0",
-    "wpackagist-plugin/wp-gatsby": "^2.0",
-    "pantheon-systems/pantheon-decoupled": "^1.0",
-    "wpackagist-plugin/wp-gatsby": "^2.0",
-    "pantheon-systems/pantheon-decoupled": "^1.0",
-    "wpackagist-plugin/wp-gatsby": "^2.0",
-    "pantheon-systems/pantheon-decoupled": "^1.0",
-    "wpackagist-plugin/wp-gatsby": "^2.0",
-    "pantheon-systems/pantheon-decoupled": "^1.0",
     "wpackagist-plugin/wp-gatsby": "^2.0",
     "pantheon-systems/pantheon-decoupled": "^1.0",
     "roots/wp-config": "*",
@@ -97,9 +96,15 @@
   "prefer-stable": true,
   "extra": {
     "installer-paths": {
-      "web/app/mu-plugins/{$name}/": ["type:wordpress-muplugin"],
-      "web/app/plugins/{$name}/": ["type:wordpress-plugin"],
-      "web/app/themes/{$name}/": ["type:wordpress-theme"]
+      "web/app/mu-plugins/{$name}/": [
+        "type:wordpress-muplugin"
+      ],
+      "web/app/plugins/{$name}/": [
+        "type:wordpress-plugin"
+      ],
+      "web/app/themes/{$name}/": [
+        "type:wordpress-theme"
+      ]
     },
     "wordpress-install-dir": "web/wp",
     "build-env": {
@@ -117,9 +122,9 @@
     "enable-patching": true
   },
   "autoload": {
-      "classmap": [
-          "upstream-configuration/scripts/ComposerScripts.php"
-      ]
+    "classmap": [
+      "upstream-configuration/scripts/ComposerScripts.php"
+    ]
   },
   "scripts": {
     "post-install-cmd": "@maybe-create-symlinks",
@@ -151,11 +156,11 @@
     ],
     "test": [],
     "upstream-require": [
-        "WordPressComposerManaged\\ComposerScripts::upstreamRequire"
+      "WordPressComposerManaged\\ComposerScripts::upstreamRequire"
     ]
   },
   "scripts-descriptions": {
-      "upstream-require": "Add a dependency to an upstream. See https://pantheon.io/docs/create-custom-upstream for information on creating custom upstreams."
+    "upstream-require": "Add a dependency to an upstream. See https://pantheon.io/docs/create-custom-upstream for information on creating custom upstreams."
   },
   "suggest": {
     "pantheon-systems/upstream-management": "Composer plugin that provides commands for managing custom upstreams on Pantheon."
